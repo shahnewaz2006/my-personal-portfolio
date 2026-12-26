@@ -2,14 +2,14 @@
 const menuToggle = document.getElementById('menuToggle');
 const mainNav = document.getElementById('mainNav');
 menuToggle.addEventListener('click', () => {
-  const isOpen = mainNav.classList.toggle('open');
-  menuToggle.setAttribute('aria-expanded', String(isOpen));
-  menuToggle.innerHTML = isOpen ? '<i class="fa-solid fa-xmark"></i>' : '<i class="fa-solid fa-bars"></i>';
+    const isOpen = mainNav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', String(isOpen));
+    menuToggle.innerHTML = isOpen ? '<i class="fa-solid fa-xmark"></i>' : '<i class="fa-solid fa-bars"></i>';
 });
 mainNav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
-  mainNav.classList.remove('open');
-  menuToggle.setAttribute('aria-expanded', 'false');
-  menuToggle.innerHTML = '<i class="fa-solid fa-bars"></i>';
+    mainNav.classList.remove('open');
+    menuToggle.setAttribute('aria-expanded', 'false');
+    menuToggle.innerHTML = '<i class="fa-solid fa-bars"></i>';
 }));
 // Typewriter Text Animation
 const roles = [
@@ -74,36 +74,36 @@ filterButtons.forEach(button => {
 const themeToggle = document.getElementById('themeToggle');
 if (localStorage.getItem('portfolio-theme') === 'light') document.body.classList.add('light');
 function updateThemeButton() {
-  const light = document.body.classList.contains('light');
-  themeToggle.innerHTML = light ? '<i class="fa-solid fa-moon"></i> Dark Mode' : '<i class="fa-solid fa-sun"></i> Light Mode';
+    const light = document.body.classList.contains('light');
+    themeToggle.innerHTML = light ? '<i class="fa-solid fa-moon"></i> Dark Mode' : '<i class="fa-solid fa-sun"></i> Light Mode';
 }
 updateThemeButton();
 themeToggle.addEventListener('click', () => {
-  document.body.classList.toggle('light');
-  localStorage.setItem('portfolio-theme', document.body.classList.contains('light') ? 'light' : 'dark');
-  updateThemeButton();
+    document.body.classList.toggle('light');
+    localStorage.setItem('portfolio-theme', document.body.classList.contains('light') ? 'light' : 'dark');
+    updateThemeButton();
 });
 // Scroll progress, active navigation and back-to-top button
 const progress = document.getElementById('scrollProgress');
 const backTop = document.getElementById('backTop');
 const sections = [...document.querySelectorAll('main section[id]')];
 window.addEventListener('scroll', () => {
-  const scrollable = document.documentElement.scrollHeight - window.innerHeight;
-  progress.style.width = `${scrollable > 0 ? (window.scrollY / scrollable) * 100 : 0}%`;
-  backTop.classList.toggle('show', window.scrollY > 450);
-  let current = 'home';
-  sections.forEach(section => { if (window.scrollY >= section.offsetTop - 150) current = section.id; });
-  mainNav.querySelectorAll('a[href^="#"]').forEach(link => link.classList.toggle('active', link.getAttribute('href') === `#${current}`));
+    const scrollable = document.documentElement.scrollHeight - window.innerHeight;
+    progress.style.width = `${scrollable > 0 ? (window.scrollY / scrollable) * 100 : 0}%`;
+    backTop.classList.toggle('show', window.scrollY > 450);
+    let current = 'home';
+    sections.forEach(section => { if (window.scrollY >= section.offsetTop - 150) current = section.id; });
+    mainNav.querySelectorAll('a[href^="#"]').forEach(link => link.classList.toggle('active', link.getAttribute('href') === `#${current}`));
 });
 backTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
 // Contact form uses the visitor's email app; no backend or data storage required.
 document.getElementById('contactForm').addEventListener('submit', event => {
-  event.preventDefault();
-  const form = new FormData(event.currentTarget);
-  const subject = encodeURIComponent(form.get('subject'));
-  const body = encodeURIComponent(`Name: ${form.get('name')}\n\n${form.get('message')}`);
-window.location.href = `mailto:shahnewaz2006s@gmail.com?subject=${subject}&body=${body}`;
-  document.getElementById('formNote').textContent = 'Your email app should open with the message ready. Replace shahnewaz2006s@gmail.com in index.html with your real email.';
+    event.preventDefault();
+    const form = new FormData(event.currentTarget);
+    const subject = encodeURIComponent(form.get('subject'));
+    const body = encodeURIComponent(`Name: ${form.get('name')}\n\n${form.get('message')}`);
+    window.location.href = `mailto:shahnewaz2006s@gmail.com?subject=${subject}&body=${body}`;
+    document.getElementById('formNote').textContent = 'Your email app should open with the message ready. Replace shahnewaz2006s@gmail.com in index.html with your real email.';
 });
 document.getElementById('year').textContent = new Date().getFullYear();
 // Statistics Counter Animation
@@ -193,3 +193,56 @@ const skillObserver = new IntersectionObserver((entries, observer) => {
 skills.forEach(skill => {
     skillObserver.observe(skill);
 });
+// Custom Mouse Cursor
+const cursorDot = document.getElementById("cursorDot");
+const cursorRing = document.getElementById("cursorRing");
+
+if (cursorDot && cursorRing &&
+    window.matchMedia("(pointer: fine)").matches) {
+
+    let mouseX = window.innerWidth / 2;
+    let mouseY = window.innerHeight / 2;
+
+    let ringX = mouseX;
+    let ringY = mouseY;
+
+    document.addEventListener("mousemove", (e) => {
+        mouseX = e.clientX;
+        mouseY = e.clientY;
+    });
+
+    function animateCursor() {
+        cursorDot.style.left = mouseX + "px";
+        cursorDot.style.top = mouseY + "px";
+
+        ringX += (mouseX - ringX) * 0.15;
+        ringY += (mouseY - ringY) * 0.15;
+
+        cursorRing.style.left = ringX + "px";
+        cursorRing.style.top = ringY + "px";
+
+        requestAnimationFrame(animateCursor);
+    }
+
+    animateCursor();
+
+    // Click: Ring expands
+    document.addEventListener("mousedown", () => {
+        cursorRing.classList.add("active");
+    });
+
+    document.addEventListener("mouseup", () => {
+        cursorRing.classList.remove("active");
+    });
+
+    // Hover: Ring expands
+    document.querySelectorAll("a, button").forEach(element => {
+        element.addEventListener("mouseenter", () => {
+            cursorRing.classList.add("hover");
+        });
+
+        element.addEventListener("mouseleave", () => {
+            cursorRing.classList.remove("hover");
+        });
+    });
+}
