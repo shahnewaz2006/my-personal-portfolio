@@ -101,8 +101,8 @@ document.getElementById('contactForm').addEventListener('submit', event => {
   event.preventDefault();
   const form = new FormData(event.currentTarget);
   const subject = encodeURIComponent(form.get('subject'));
-  const body = encodeURIComponent(`Name: ${form.get('name')}\nEmail: ${form.get('email')}\n\n${form.get('message')}`);
-  window.location.href = `mailto:shahnewaz2006s@gmail.com?subject=${subject}&body=${body}`;
+  const body = encodeURIComponent(`Name: ${form.get('name')}\n\n${form.get('message')}`);
+window.location.href = `mailto:shahnewaz2006s@gmail.com?subject=${subject}&body=${body}`;
   document.getElementById('formNote').textContent = 'Your email app should open with the message ready. Replace shahnewaz2006s@gmail.com in index.html with your real email.';
 });
 document.getElementById('year').textContent = new Date().getFullYear();
