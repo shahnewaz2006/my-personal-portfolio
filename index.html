@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Md. Shah Newaz — CST Diploma Student, aspiring software and web developer." />
+  <title>Md. Shah Newaz | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Orbitron:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress"></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="ShahNewaz home">
+      <span class="brand-mark"><i class="fa-solid fa-code"></i></span>
+      <span>Shah Newaz</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+    <nav class="nav" id="mainNav">
+      <a href="#home" class="active">Home</a>
+      <a href="#about">About</a>
+      <a href="#works">Works</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+      <a class="nav-cv" href="assets/CV.pdf" download>Download CV 
+        <i class="fa-solid fa-download"></i>
+      </a>
+      <button id="themeToggle" class="theme-toggle">
+        <i class="fa-solid fa-sun"></i> Light Mode
+      </button>
+    </nav>
+  </header>
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy">
+        <span class="eyebrow">HELLO I'M</span>
+        <h1>Md. Shah <span>Newaz</span></h1>
+        <p class="hero-role">A Passionate <span id="typingText">Web Developer</span><b class="typing-cursor">|</b></p>
+        <a class="outline-btn" href="#contact">SAY HELLO <i class="fa-regular fa-paper-plane"></i></a>
+        <div class="social-rail" aria-label="Social links">
+          <a href="https://github.com/shahnewaz2006" target="_blank" rel="noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+          <a href="https://www.linkedin.com/in/shahnewaz2006" target="_blank" rel="noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="https://www.facebook.com/share/1EU1Dw1krr/" target="_blank" rel="noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        </div> 
+      </div>
+      <div class="hero-visual">
+        <div class="hero-orbit"></div>
+        <div class="hero-photo"><img src="assets/profile.png" alt="Md. Shah Newaz profile photo" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
+          <div class="photo-fallback"><i class="fa-solid fa-user"></i></div></div>
+        <span class="orbit-dot dot-one"></span><span class="orbit-dot dot-two"></span>
+      </div>
+      <div class="hero-bottom"><span>SCROLL TO EXPLORE</span><span class="line"></span><span>01 / 06</span></div>
+    </section>
+    <section class="feature-strip section-wrap" aria-label="What I am learning">
+      <article class="feature-card"><span class="feature-icon"><i class="fa-solid fa-laptop-code"></i></span>
+        <h3>Build for the Web</h3>
+        <p>Learning to create responsive websites with HTML, CSS, Bootstrap and JavaScript.</p>
+      </article>
+      <article class="feature-card"><span class="feature-icon"><i class="fa-solid fa-code"></i></span>
+        <h3>Learn Programming</h3>
+        <p>Practising programming fundamentals with Python, Java and problem solving.</p>
+      </article>
+      <article class="feature-card"><span class="feature-icon"><i class="fa-solid fa-lightbulb"></i></span>
+        <h3>Explore Technology</h3>
+        <p>Developing practical skills through coursework, small projects and continuous learning.</p>
+      </article>
+    </section>
+    <section class="about section section-wrap" id="about">
+      <div class="about-photo"><img src="assets/about.png" alt="Profile photo" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
+        <div class="photo-fallback"><i class="fa-solid fa-user"></i><span>Add about.jpg</span></div>
+        <span class="photo-stamp">SHAH NEWAZ<br><small>PORTFOLIO</small></span>
+      </div>
+      <div class="about-content"><span class="section-kicker">ABOUT ME</span>
+        <h2>I Develop <span>Ideas</span> into Digital Experiences</h2>
+        <p class="muted">I'm Md. Shah Newaz, a Diploma in Computer Science and Technology (CST) student. I enjoy learning web development and programming, building practical projects, and improving my skills step by step.</p>
+        <div class="info-grid"><div><small>Name</small><strong>Md. Shah Newaz</strong></div>
+        <div><small>Study</small><strong>Diploma in CST</strong></div>
+        <div><small>Semester</small><strong>6th Semester</strong></div>
+        <div><small>Career Interest</small><strong>Software & Web Development</strong></div>
+        <div><small>Location</small><strong>Bangladesh</strong></div>
+        <div><small>Availability</small><strong>Open to learning opportunities</strong></div>
+      </div>
+        <a class="solid-btn" href="assets/cv.txt" download>Download My CV <i class="fa-solid fa-download"></i></a>
+      </div>
+    </section>
+    <section class="activity section-wrap" id="activity">
+      <div class="center-heading"><span class="section-kicker">MY JOURNEY</span>
+        <h2>Learning & <span>Activities</span></h2>
+        <p class="muted">A few areas where I am building experience and practical knowledge.</p>
+      </div>
+      <div class="activity-grid">
+        <article class="activity-card">
+          <i class="fa-solid fa-graduation-cap"></i>
+          <div>
+            <h3>Academic Learning</h3>
+            <p>Computer Science & Technology coursework and class assignments.</p>
+          </div>
+        </article>
+        <article class="activity-card"><i class="fa-solid fa-laptop-code"></i>
+          <div>
+            <h3>Web Development</h3>
+            <p>Practising front-end development and building portfolio projects.</p>
+          </div>
+        </article>
+        <article class="activity-card"><i class="fa-solid fa-users"></i>
+          <div>
+            <h3>Team Collaboration</h3>
+            <p>Interested in learning teamwork, communication and professional practices.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section class="projects section section-wrap" id="projects">
+      <div class="section-heading">
+        <div>
+          <span class="section-kicker">PROJECTS</span>
+          <h2>My Practice <span>Projects</span></h2>
+        </div>
+        <p class="muted"><!-- A selection of projects and exercises. Replace the sample links with your live project URLs. --></p>
+      </div>
+      <div class="project-filters" id="projectFilters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="web">Web Design</button>
+        <button class="filter-btn" data-filter="programming">Programming</button>
+        <button class="filter-btn" data-filter="database">Database</button>
+      </div>
+      <div class="project-list" id="projectList">
+        <article class="project-row" data-category="web">
+          <span class="project-number">01</span>
+          <div>
+            <small>WEB DESIGN</small>
+            <h3>Personal Portfolio Website</h3>
+            <p>Personal profile website built with HTML and CSS.</p>
+          </div>
+          <a href="#contact" class="project-link" aria-label="Personal portfolio project">
+            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+          </a>
+        </article>
+        <article class="project-row" data-category="web">
+          <span class="project-number">02</span>
+          <div>
+            <small>WEB DESIGN</small>
+            <h3>Business Website</h3>
+            <p>Responsive business website practice using HTML, CSS and Bootstrap.</p>
+          </div>
+          <a href="#contact" class="project-link" aria-label="Business website project">
+            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+          </a>
+        </article>
+        <article class="project-row" data-category="programming">
+          <span class="project-number">03</span>
+          <div>
+            <small>PROGRAMMING</small>
+            <h3>Programming Exercises</h3>
+            <p>Small practice tasks to strengthen programming fundamentals.</p>
+          </div>
+          <a href="#contact" class="project-link" aria-label="Programming exercises">
+            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+          </a>
+        </article>
+        <article class="project-row" data-category="database">
+          <span class="project-number">04</span>
+          <div>
+            <small>DATABASE</small>
+            <h3>Database Coursework</h3>
+            <p>Learning database concepts, data organization and SQL fundamentals.</p>
+          </div>
+          <a href="#contact" class="project-link" aria-label="Database coursework">
+            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+          </a>
+        </article>
+      </div>
+    </section>
+    <section class="works section-wrap" id="works">
+      <div class="works-bg">WORKS</div>
+      <div class="works-copy">
+        <span class="section-kicker">MY FOCUS</span>
+        <h2>Curiosity Today.<br><span>Capability Tomorrow.</span></h2>
+        <p class="muted">I believe consistent practice, curiosity and real projects are the foundation of a strong career in technology.</p>
+      </div>
+      <div class="stat-grid">
+        <!-- 1st Box -->
+        <div class="stat-card">
+          <strong class="counter" data-target="4">0</strong>
+          <span>Projects Completed</span>
+        </div>
+        <!-- 2nd Box -->
+        <div class="stat-card">
+          <strong class="counter" data-target="3" data-suffix="+">0</strong>
+          <span>Core Languages Learning</span>
+        </div>
+        <!-- 3rd Box -->
+        <div class="stat-card">
+          <strong class="counter" data-target="100" data-suffix="%">0</strong>
+          <span>Learning Mindset</span>
+        </div>
+        <!-- 4th Box -->
+        <div class="stat-card">
+          <strong class="counter" data-target="6">0</strong>
+          <span>Current Semester</span>
+        </div>
+      </div>
+    </section>
+    <section class="education section section-wrap" id="education">
+      <div class="section-heading">
+        <div>
+          <span class="section-kicker">EDUCATION</span>
+          <h2>My Academic <span>Journey</span></h2>
+        </div>
+        <p class="muted">My education and ongoing learning path.</p>
+      </div>
+      <div class="education-layout">
+        <div class="timeline">
+          <article class="timeline-item">
+            <span class="timeline-dot"></span>
+            <small>2023 — PRESENT</small>
+            <h3>Diploma in Computer Science & Technology</h3>
+            <p>Currently studying — 6th Semester</p>
+            <span class="timeline-tag">BTEB / Polytechnic</span>
+          </article>
+          <article class="timeline-item">
+            <span class="timeline-dot"></span>
+            <small>PREVIOUS EDUCATION</small>
+            <h3>Secondary School Certificate (SSC)</h3>
+            <p>Radhanagar High School</p>
+            <span class="timeline-tag">Science</span>
+          </article>
+          <article class="timeline-item">
+            <span class="timeline-dot"></span>
+            <small>PROFESSIONAL LEARNING</small>
+            <h3>Web Design & Freelancing Course</h3>
+            <p>Learning practical web design and digital service skills.</p>
+            <span class="timeline-tag">Ongoing Learning</span>
+          </article>
+        </div>
+        <div class="education-image">
+          <img src="assets/education.jpg" alt="Education or campus" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
+          <div class="photo-fallback">
+            <i class="fa-solid fa-building-columns"></i>
+            <span>Add education.jpg</span>
+          </div>
+          <span class="image-watermark">EDUCATION</span>
+        </div>
+      </div>
+    </section>
+    <section class="skills section-wrap" id="skills">
+      <div class="center-heading">
+        <span class="section-kicker">SKILLS</span>
+        <h2>Technical <span>Expertise</span></h2>
+        <p class="muted">Skills I am currently learning and practising. Progress levels are editable estimates, not formal test scores.</p>
+      </div>
+      <div class="skills-grid">
+        <div class="skill" data-level="70">
+          <div class="skill-ring">
+            <span>0%</span>
+          </div>
+          <b>HTML</b>
+        </div>
+        <div class="skill" data-level="65">
+          <div class="skill-ring">
+            <span>0%</span>
+          </div>
+          <b>CSS</b>
+        </div>
+        <div class="skill" data-level="40">
+          <div class="skill-ring">
+            <span>0%</span>
+          </div>
+          <b>JavaScript</b>
+        </div>
+        <div class="skill" data-level="35">
+          <div class="skill-ring">
+            <span>0%</span>
+          </div>
+          <b>Python</b>
+        </div>
+        <div class="skill" data-level="30">
+          <div class="skill-ring">
+            <span>0%</span>
+          </div>
+          <b>Java</b>
+        </div>
+        <div class="skill" data-level="55">
+          <div class="skill-ring">
+            <span>0%</span>
+          </div>
+          <b>Bootstrap</b>
+        </div>
+        <div class="skill" data-level="45">
+          <div class="skill-ring">
+            <span>0%</span>
+          </div>
+          <b>Web Design</b>
+        </div>
+        <div class="skill" data-level="60">
+          <div class="skill-ring">
+            <span>0%</span>
+          </div>
+          <b>MS Office</b>
+        </div>
+      </div>
+    </section>
+    <section class="testimonial section section-wrap">
+      <div class="testimonial-card">
+        <div class="quote-mark">“</div>
+        <span class="section-kicker">MY PRINCIPLE</span>
+        <h2>Learn continuously.<br>
+          <span>Build meaningfully.</span>
+        </h2><p>Every project is an opportunity to learn something new. My goal is to turn knowledge into useful digital solutions.</p>
+        <div class="quote-author">
+          <span class="avatar-mini">SN</span>
+          <div><strong>Md. Shah Newaz</strong>
+            <small>CST Diploma Student</small>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-art">
+        <i class="fa-solid fa-laptop-code"></i>
+        <span>CODE · LEARN · CREATE</span>
+      </div>
+    </section>
+    <section class="contact section section-wrap" id="contact">
+      <div class="center-heading">
+        <span class="section-kicker">LET'S CONNECT</span>
+        <h2>Contact <span>Me</span></h2>
+        <p class="muted">Have a project idea, learning opportunity or collaboration in mind? Send me a message.</p>
+      </div>
+      <div class="contact-layout">
+        <div class="contact-details">
+          <a class="contact-card" href="mailto:shahnewaz2006s@gmail.com">
+            <i class="fa-regular fa-envelope"></i>
+            <span><small>Email</small>
+              <strong>shahnewaz2006s@gmail.com</strong>
+            </span>
+          </a>
+          <div class="contact-card">
+            <i class="fa-solid fa-location-dot"></i>
+            <span><small>Location</small>
+              <strong>Feni, Bangladesh</strong>
+            </span>
+          </div>
+          <!-- WhatsApp Contact Card -->
+          <div class="contact-card">
+            <i class="fab fa-whatsapp whatsapp-icon"></i>
+            <div>
+              <small>WhatsApp</small>
+              <a href="https://wa.me/8801875106243" target="_blank" rel="noopener noreferrer">
+                Chat with me
+              </a>
+            </div>
+          </div>
+          <div class="contact-social">
+            <a href="https://github.com/shahnewaz2006" aria-label="GitHub">
+              <i class="fa-brands fa-github"></i>
+            </a>
+            <a href="https://www.facebook.com/share/1EU1Dw1krr/" aria-label="Facebook">
+              <i class="fa-brands fa-facebook-f"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/mdshahnewaz2006" aria-label="LinkedIn">
+              <i class="fa-brands fa-linkedin-in"></i>
+            </a>
+          </div>
+        </div>
+      <form class="contact-form" id="contactForm">
+        <div class="form-row">
+          <label>Your Name<input name="name" type="text" placeholder="Your name" required></label>
+          <label>Your Email<input name="email" type="email" placeholder="Your email" required></label>
+        </div>
+        <label>Subject<input name="subject" type="text" placeholder="Message subject" required></label>
+        <label>Your Message<textarea name="message" rows="5" placeholder="Write your message..." required></textarea>
+        </label>
+        <button class="solid-btn" type="submit">Send Message <i class="fa-regular fa-paper-plane"></i></button>
+        <p class="form-note" id="formNote">This opens your email app to send the message. No message is stored on this website.</p>
+      </form>
+    </div>
+    <div class="map-panel">
+      <iframe
+        src="https://maps.google.com/maps?q=Notun%20Ranirhat%20Bazar%2C%20Feni%20Sadar%2C%20Feni%2C%20Bangladesh&z=16&output=embed"
+        width="100%"
+        height="100%"
+        style="border:0;"
+        loading="lazy"
+        allowfullscreen>
+      </iframe>
+    </div>
+  </section>
+</main>
+<footer class="footer">
+  <a class="brand" href="#home">
+    <span class="brand-mark">
+      <i class="fa-solid fa-code"></i>
+    </span><span>Shah Newaz</span>
+  </a>
+  <p>Learning, creating and growing through technology.</p>
+  <div class="footer-links">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </div>
+  <small>© <span id="year"></span> Md. Shah Newaz. All Rights Reserved.</small>
+</footer>
+<button class="back-top" id="backTop" aria-label="Back to top">
+  <i class="fa-solid fa-arrow-up"></i>
+</button>
+<script src="js/script.js"></script>
+</body>
+</html>
